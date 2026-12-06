@@ -1,0 +1,81 @@
+let isLoggedIn = true; // ইউজার লগইন করা আছে
+let isRaining = false; // বৃষ্টি হচ্ছে না
+
+console.log(isLoggedIn); // true
+console.log(typeof isRaining); // boolean
+
+
+
+
+console.log(5 > 3);       // 5 কি 3 এর চেয়ে বড়? হ্যাঁ
+console.log(2 > 9);       // 2 কি 9 এর চেয়ে বড়? না
+console.log(4 === 4);     // 4 কি 4 এর সমান? হ্যাঁ
+
+let age = 20;
+let isAdult = age >= 18;   // ফলাফল Boolean, তাই isAdult এ true বসবে
+console.log(isAdult);
+
+
+
+let userEmail;               // ভেরিয়েবল বানালাম, কিন্তু কোনো মান দিইনি
+
+console.log(userEmail);        // JavaScript নিজে থেকে undefined বসিয়েছে
+console.log(typeof userEmail);  // টাইপও undefined
+
+userEmail = "foysal@example.com";   // পরে মান দিলাম
+console.log(userEmail);
+
+
+
+let middleName = null;    // আমি জানি এই ব্যক্তির মধ্য নাম নেই, তাই ইচ্ছা করে null
+
+console.log(middleName);        // null
+console.log(typeof middleName);  // object (নিচে কারণ দেখো)
+
+
+
+
+
+
+
+
+
+
+console.log(Boolean(0));         // false
+console.log(Boolean(""));        // false (খালি লেখা)
+console.log(Boolean(null));      // false
+console.log(Boolean(undefined)); // false
+console.log(Boolean(NaN));       // false
+
+console.log(Boolean(1));         // true
+console.log(Boolean("hello"));   // true
+console.log(Boolean("0"));       // true (কোটেশনে থাকা "0" খালি নয়)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+isStudent নামে একটি Boolean ভেরিয়েবল বানাও এবং তার মান ও typeof প্রিন্ট করো।
+
+
+মান ছাড়া let city; লিখে প্রিন্ট করো, তারপর "Dhaka" বসিয়ে আবার প্রিন্ট করো।
+
+
+nickname ভেরিয়েবলে ইচ্ছা করে "কিছু নেই" বোঝাতে null রাখো এবং প্রিন্ট করো।
+
+
+age = 16 নিয়ে canVote = age >= 18 বানাও এবং প্রিন্ট করো।
+
+
+নিচের মানগুলো Boolean( ) এ দিয়ে আগে আন্দাজ করো, তারপর চালাও: 0, "hi", "", "0"।
